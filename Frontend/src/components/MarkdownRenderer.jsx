@@ -1,4 +1,4 @@
-import React from "react";
+
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -9,7 +9,10 @@ function CodeBlock({ inline, className, children }) {
   const match = /language-(\w+)/.exec(className || "");
 
   const copyCode = () => {
-    navigator.clipboard.writeText(String(children).replace(/\n$/, ""));
+    navigator.clipboard.writeText(
+      String(children).replace(/\n$/, "")
+    );
+
     alert("Code copied!");
   };
 
@@ -102,7 +105,7 @@ function MarkdownRenderer({ text }) {
           <td className="border border-gray-500 px-3 py-2">
             {children}
           </td>
-        ),
+        )
       }}
     >
       {text}
