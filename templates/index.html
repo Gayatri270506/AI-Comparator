@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <section class="hero">
+
+        <div class="badge">
+            🚀 Compare AI Models Instantly
+        </div>
+
+        <h1>
+            AI Comparator
+        </h1>
+
+        <p>
+            Compare ChatGPT, Gemini, and Hugging Face side by side with one prompt.
+            Fast. Beautiful. Simple.
+        </p>
+
+        <div class="prompt-box">
+
+            <textarea
+                placeholder="Ask anything... Example: Explain Python decorators with examples.">
+            </textarea>
+
+            <div class="model-selection">
+
+                <div class="model-card active">
+                    🤖
+                    <span>ChatGPT</span>
+                </div>
+
+                <div class="model-card active">
+                    💎
+                    <span>Gemini</span>
+                </div>
+
+                <div class="model-card active">
+                    🤗
+                    <span>Hugging Face</span>
+                </div>
+
+            </div>
+<section class="response-section">
+
+    <div class="response-card">
+
+        <div class="card-header">
+
+            <h2>🤖 ChatGPT</h2>
+
+            <span class="status">Waiting...</span>
+
+        </div>
+
+        <div class="response-body">
+
+            Response will appear here.
+
+        </div>
+
+    </div>
+
+    <div class="response-card">
+
+        <div class="card-header">
+
+            <h2>💎 Gemini</h2>
+
+            <span class="status">Waiting...</span>
+
+        </div>
+
+        <div class="response-body">
+
+            Response will appear here.
+
+        </div>
+
+    </div>
+
+    <div class="response-card">
+
+        <div class="card-header">
+
+            <h2>🤗 Hugging Face</h2>
+
+            <span class="status">Waiting...</span>
+
+        </div>
+
+        <div class="response-body">
+
+            Response will appear here.
+
+        </div>
+
+    </div>
+
+</section>
+            <button class="compare-btn">
+                🚀 Compare AI
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+{% endblock %}
