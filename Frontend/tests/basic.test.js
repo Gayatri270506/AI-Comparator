@@ -6,7 +6,7 @@ describe("AI Comparator Basic Tests", () => {
     const firstValue = 10;
     const secondValue = 20;
 
-    expect(firstValue).toBeLessThan(secondValue);
+   expect(firstValue).toBeGreaterThan(secondValue);
   });
 
   it("should check that the application name is correct", () => {
